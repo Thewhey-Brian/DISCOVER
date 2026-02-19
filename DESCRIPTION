@@ -1,0 +1,35 @@
+Package: DISCOVER
+Type: Package
+Title: Single-Cell Multiome Integration with GWAS/TWAS Results
+Version: 0.1.0
+Authors@R: person("Xinyu", "Guo", email = "xguo45@jhu.edu", role = c("aut", "cre"))
+Description: Integrates single-cell multiome data (RNA-seq + ATAC-seq) with
+    GWAS/TWAS results using mixture models and XICOR correlation analysis to
+    identify cell-specific regulatory mechanisms.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
+Imports:
+    dplyr,
+    tibble,
+    Matrix,
+    flexmix,
+    XICOR,
+    future,
+    furrr,
+    progressr,
+    parallelly,
+    stats,
+    IRanges,
+    rlang,
+    ggplot2
+Suggests:
+    ChIPseeker,
+    TxDb.Hsapiens.UCSC.hg38.knownGene,
+    TxDb.Mmusculus.UCSC.mm10.knownGene,
+    org.Hs.eg.db,
+    org.Mm.eg.db,
+    GenomicRanges
