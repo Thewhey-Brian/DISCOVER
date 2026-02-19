@@ -20,7 +20,7 @@ diseases. It uses a two-stage approach:
 ```r
 # Install DISCOVER from GitHub
 if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
-remotes::install_github("yourusername/DISCOVER")
+remotes::install_github("Thewhey-Brian/DISCOVER")
 
 # Bioconductor dependencies (for peak annotation)
 if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
@@ -273,5 +273,5 @@ Xinyu Guo, Johns Hopkins University (<xguo45@jhu.edu>)
 
 ## Support
 
-Please use [GitHub Issues](https://github.com/yourusername/DISCOVER/issues) to report bugs
+Please use [GitHub Issues](https://github.com/Thewhey-Brian/DISCOVER/issues) to report bugs
 or request features.
